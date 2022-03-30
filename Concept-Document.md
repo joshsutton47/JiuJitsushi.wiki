@@ -12,9 +12,9 @@ _**Version 1.0**_
 
 **PLATFORM**: PC
 
-**GENRE**: *Simulation? Loosely Action?* (subject to change upon further agreement)
+**GENRE**: Simulation/Puzzle
 
-**RATING**: E/Everyone (pretty sure this is all we can get away with)
+**RATING**: E
 
 **TARGET**: (requires further inquiry)
 
@@ -42,7 +42,7 @@ _**Version 1.0**_
 
 # 4. Premise
 
--
+- You've been fishing your entire life, but come upon an unknown fishing hamlet. You ask what fish lie within the waters and the local residents murmur and stare at you wide-eyed and answer "TRIDENT-NOSE-FISH!" Determined to catch this legendary fish, you set out your line into the depths of this foggy village.
 
 ## i. Game Setting
 
