@@ -28,9 +28,9 @@ _**Version 1.0**_
 
 ## i. Unique Selling Points
 
-* - Mixes action game concepts with fishing simulation.
+- Mixes action game concepts with fishing simulation.
 
-* -
+-
 
 # 3. Game Objectives
 
