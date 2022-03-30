@@ -12,11 +12,11 @@ _**Version 1.0**_
 
 **PLATFORM**: PC
 
-**GENRE**: 
+**GENRE**: *Simulation? Loosely Action?* (subject to change upon further agreement)
 
-**RATING**: 
+**RATING**: E/Everyone (pretty sure this is all we can get away with)
 
-**TARGET**: 
+**TARGET**: (requires further inquiry)
 
 ## i. High Concept
 
@@ -28,13 +28,13 @@ _**Version 1.0**_
 
 ## i. Unique Selling Points
 
-* -
+* - Mixes action game concepts with fishing simulation.
 
 * -
 
 # 3. Game Objectives
 
--
+- **Primary Objective**: Catch the mythical Trident-Nose-Fish
 
 ## i. Sub Objectives
 
@@ -46,7 +46,7 @@ _**Version 1.0**_
 
 ## i. Game Setting
 
--
+- *The ocean?* -(more details are necessary, we should probably flesh this out, or if it really will just be "the ocean", then we should probably remove this as a section and just make sure that is clear in the story synopsis)
 
 ## ii. Player’s Role
 
