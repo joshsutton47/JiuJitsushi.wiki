@@ -46,7 +46,7 @@ _**Version 1.0**_
 
 ## i. Game Setting
 
-- *The ocean?* -(more details are necessary, we should probably flesh this out, or if it really will just be "the ocean", then we should probably remove this as a section and just make sure that is clear in the story synopsis)
+- In a seemingly isolated beach, there's a fishing hamlet with an unknowingly deep trench with scary, exotic, and mythical fish to catch.
 
 ## ii. Player’s Role
 
