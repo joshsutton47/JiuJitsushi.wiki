@@ -16,11 +16,11 @@ _**Version 1.0**_
 
 **RATING**: E
 
-**TARGET**: (requires further inquiry)
+**TARGET**: Young, Casual Gamers (10+)
 
 ## i. High Concept
 
--
+- JiuJitsushi isn't your average fishing simulator where you wait for fish bite. This time, you're taking on the task of aggressive fishing and using the fish you catch to spear more fish. The Dark Souls of Fishing Simulators. It truly makes you feel as if you're hunting fish.
 
 > X-Statement
 
