@@ -38,7 +38,7 @@ _**Version 1.0**_
 
 ## i. Sub Objectives
 
--
+- The personal goal of catching the more difficult and rarer fish.
 
 # 4. Premise
 
@@ -50,4 +50,4 @@ _**Version 1.0**_
 
 ## ii. Player’s Role
 
--
+- The player is a fisherman that is hunting for fish that is deeper and deeper within the water for the rarest catch.
