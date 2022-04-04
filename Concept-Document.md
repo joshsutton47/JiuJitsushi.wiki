@@ -20,9 +20,9 @@ _**Version 1.0**_
 
 ## i. High Concept
 
-- JiuJitsushi isn't your average fishing simulator where you wait for fish bite. This time, you're taking on the task of aggressive fishing and using the fish you catch to spear more fish. The Dark Souls of Fishing Simulators. It truly makes you feel as if you're hunting fish.
+- JiuJitsushi isn't your average fishing simulator where you wait for fish bite. This time, you're taking on the offensive on these sea creatures. You've tasked yourself to  of aggressive fishing and using the same catches found in the depths to spear more fish. Fishermen must spear downwards and avoid lesser fish towards specific targets, capturing other fish and using them as your own harpoon for more unique ways of catching. With a limited amount of bait, catching bigger game would amount to bigger rewards. 
 
-> X-Statement
+> Starting from the top and spearing fish to the bottom in this martial-arts spoofing simulator. Hw-tah! the perfect blend of fishing and martial arts.
 
 # 2. Game Features
 
