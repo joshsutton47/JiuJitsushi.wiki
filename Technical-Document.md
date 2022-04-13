@@ -2,7 +2,7 @@ I. [Asset List and External Libraries](https://github.com/joshsutton47/JiuJitsus
 
 II. [Class Assignments](https://github.com/joshsutton47/JiuJitsushi/wiki/Class-Assignments)
 
-III. [Code Organization](google.com)
+III. [Code Organization](https://github.com/joshsutton47/JiuJitsushi/wiki/Code-Organization)
 * a. UML Diagram
 
 IV. [Coding Guidelines](https://github.com/joshsutton47/JiuJitsushi/wiki/Coding-Guidelines)
