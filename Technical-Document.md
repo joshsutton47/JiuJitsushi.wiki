@@ -7,4 +7,5 @@
 * 1-4-B. Variables
 * 1-4-C. Loops / Conditionals
 * 1-4-D. Other formating or terminology to be used
-1-6. Branching Policy
+* 1-5. Game Glossary (optional)
+* 1-6. Branching Policy
