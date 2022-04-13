@@ -1,4 +1,4 @@
-I. Asset List and & External Libraries
+I. [Asset List and External Libraries](https://github.com/joshsutton47/JiuJitsushi/wiki/Asset-List-&-External-Libraries)
 
 II. Class Assignments
 
