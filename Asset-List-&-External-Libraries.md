@@ -5,12 +5,24 @@ o List who is working on what assets and where you got them
 
 Model - Model Name - Creator - Completed - Completion Date
  
+| Model | Model Name | Creator | Completion Date |
+| --- | --- | --- | --- |
+| Boat |
+| Water Gradient | Gradient.png | Jeremiah | 4.18.22 | 
+
 # UI Assets 
 (for UI elements)
 
-Sprite - Sprite Name - Locations - Description - Completed - Completion Date
+| Sprite | Sprite Name | Location | Description | Completion Date |
+| --- | --- | --- | --- | --- |
+| filler | word |
+
 
 # Credits 
 (for outside assets)
 
 Asset - File Name - Source
+| Asset | File Name | Source | 
+| --- | --- | --- |
+|  |
+|  |
