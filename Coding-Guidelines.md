@@ -11,7 +11,7 @@ o This section describes the code conventions that will be applied during the de
 * Comments were added after most variables to tell how it was used
 
 # Loops / Conditionals
-Comments were placed before if statements stating how it works or the condition it needs to follow.
+* Comments were placed before if statements stating how it works or the condition it needs to follow.
 
 # Formatting or Terminology
 * A new line was placed before and after sets of variables, loops, conditionals, and functions for easier readability.
