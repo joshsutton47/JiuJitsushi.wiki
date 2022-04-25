@@ -1,4 +1,11 @@
-## Concept Document
+## [Concept Document](https://github.com/joshsutton47/JiuJitsushi/wiki/Concept-Document)
+I. [Game Overview](https://github.com/joshsutton47/JiuJitsushi/wiki/Concept-Document#1-game-overview)
+
+II. [Game Features](https://github.com/joshsutton47/JiuJitsushi/wiki/Concept-Document#2-game-features)
+
+III. [Game Objectives](https://github.com/joshsutton47/JiuJitsushi/wiki/Concept-Document#3-game-objectives)
+
+IV. [Premise](https://github.com/joshsutton47/JiuJitsushi/wiki/Concept-Document#4-premise) 
 
 ## Technical Document
 
