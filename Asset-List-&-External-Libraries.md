@@ -33,4 +33,3 @@ o List who is working on what assets and where you got them
 | Coin Sound Effect | Coin.mp3 | https://directory.audio/sound-effects/foley/1399-coins-shuffling | 
 | Splash Sound Effect | Splash.mp3 | https://directory.audio/sound-effects/foley/1777-splashing-water | 
 | Skewer Sound Effect | FishCatch.mp3 | https://directory.audio/sound-effects/sports/228-iron-club-hits-golf-ball | 
-| No outside assets. | Remove if not using outside audio assets. |
