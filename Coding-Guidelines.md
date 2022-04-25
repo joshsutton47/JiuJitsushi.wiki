@@ -4,7 +4,7 @@ o This section describes the code conventions that will be applied during the de
 
 
 # Variables
-
+Variables in classes are named first with the object that they are for, followed by the aspect of the object that they manage. (i.e. boatSpeed).
 
 # Loops / Conditionals
 
