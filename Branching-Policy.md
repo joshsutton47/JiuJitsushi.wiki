@@ -17,3 +17,7 @@ o Models-Josh2
 o ReelIn
 o add-license-1
 o basicFishScript
+
+# Branch Methodology 
+The branches were named after the core gameplay mechanics that would be programmed with the main creator's name afterwards. Branches became merged into main when there were overlaps into other people's scripts and assets in the scenes. Changes were reverted if there were anything gamebreaking during testing. 
+
