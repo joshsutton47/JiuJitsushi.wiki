@@ -20,14 +20,14 @@ o List who is working on what assets and where you got them
 
 | Sprite | Sprite Name | Location | Description | Completion Date |
 | --- | --- | --- | --- | --- |
-| filler | word |
-
+| Title | txt_GameTitle | Start Scene | The title of the game. | 4.25.22 |
+| Start | btn_Start | Start Scene | Start game button. | 4.25.22 |
+| Exit | btn_Exit | Start Scene | Exit Game button. | 4.25.22 |
+| Credits | txt_Credits | Start Scene | Credits for game creators. | 4.25.22 |
+| Copyright | txt_Copyright | Start Scene | Copyright date. | 4.25.22 |
 
 # Credits 
-(for outside assets)
 
-Asset - File Name - Source
-| Asset | File Name | Source | 
-| --- | --- | --- |
-|  |
-|  |
+| Asset | File Name | Source |
+| --- | --- | --- | 
+| No outside assets. | Remove if not using outside audio assets. |
