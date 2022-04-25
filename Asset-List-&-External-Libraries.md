@@ -2,14 +2,18 @@ o List who is working on what assets and where you got them
 
 # Game Models 
 (for sprites and elements made in game play)
-
-Model - Model Name - Creator - Completed - Completion Date
  
 | Model | Model Name | Creator | Completion Date |
 | --- | --- | --- | --- |
-| Boat | "Boat" | Thomas | 4.13.22 |
+| Boat |
 | Water Gradient | Gradient.png | Jeremiah | 4.18.22 | 
-|
+| Harpoon | harpoon.fbx | Josh | 4.23.22 |
+| Upgraded Harpoon | swordfishHarpoon2.fbx | Josh | 4.23.22 |
+| Swordfish | model_swordfish.fbx | Josh | 4.23.22 |
+| Red Fish | model_Red_fish.fbx | Josh | 4.23.22 |
+| Green Fish | model_Green_fish.fbx | Josh | 4.23.22 |
+| Yellow Fish | model_Yellow_fish.fbx | Josh | 4.23.22 |
+| Purple Fish | model_Purple_fish.fbx | Josh | 4.23.22 |
 
 # UI Assets 
 (for UI elements)
