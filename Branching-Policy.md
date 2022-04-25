@@ -3,7 +3,7 @@ o Names of each branch and what they are used for
 * Each team member should have their own branch
 * A Merged branch should be used for testing, before committing to main
 
-#List of Branches
+# List of Branches
 
 o Boat—-Thomas
 
