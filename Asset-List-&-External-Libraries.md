@@ -9,6 +9,7 @@ Model - Model Name - Creator - Completed - Completion Date
 | --- | --- | --- | --- |
 | Boat | "Boat" | Thomas | 4.13.22 |
 | Water Gradient | Gradient.png | Jeremiah | 4.18.22 | 
+|
 
 # UI Assets 
 (for UI elements)
