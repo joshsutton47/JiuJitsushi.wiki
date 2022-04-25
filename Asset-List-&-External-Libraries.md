@@ -26,12 +26,6 @@ o List who is working on what assets and where you got them
 | Credits | txt_Credits | Start Scene | Credits for game creators. | 4.25.22 |
 | Copyright | txt_Copyright | Start Scene | Copyright date. | 4.25.22 |
 
-# Audio Assets
- 
-| Model | Model Name | Creator | Completion Date |
-| --- | --- | --- | --- |
-
-
 # Credits 
 
 | Asset | File Name | Source |
