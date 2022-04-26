@@ -5,7 +5,7 @@ o List who is working on what assets and where you got them
  
 | Model | Model Name | Creator | Completion Date |
 | --- | --- | --- | --- |
-| Boat | Boat | Thomas | 4.13.22
+| Boat | model_Boat | Josh | 4.25.22
 | Water Gradient | Gradient.png | Jeremiah | 4.18.22 | 
 | Harpoon | harpoon.fbx | Josh | 4.23.22 |
 | Upgraded Harpoon | swordfishHarpoon2.fbx | Josh | 4.23.22 |
